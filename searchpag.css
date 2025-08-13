@@ -1,0 +1,204 @@
+@font-face {
+    font-family: "Bold";
+    src: url(fonts/Assistant-Bold.woff2);
+}
+@font-face{
+    font-family: "Regular";
+    src: url(fonts/Assistant-Regular.woff2);
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    min-height: 100%;
+    margin: 0;
+    /* font-family: Assistant, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; */
+    font-family: "Regular";
+    font-size: 13px;
+    line-height: 1.45857143;
+    color: #424553;
+    background-color: #fff;
+}
+.lyut{
+    position: relative;
+}
+.site-nav{
+    background-color: #fff;
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    box-shadow: 0 1px 2px 0 rgba(148, 150, 159, .3);
+}
+.shadd{
+    background-color: #fff;
+    /* position: fixed; */
+    z-index: 100%;
+    width: 100%;
+    box-shadow: 0 1px 2px 0 rgba(148, 150, 159, .3);
+}
+.head-back{
+    display: inline-block;
+
+}
+.shback{
+    margin-left: 16px !important;
+    display: inline-block;
+    vertical-align: top;
+    width: 24px;
+    height: 24px;
+    margin: 16px 16px 16px 0;
+    overflow: hidden;
+}
+.mnct{
+    /* padding: 56px; */
+    padding-top: 56px;
+}
+.rctpg{
+    min-height: calc(100vh - 50px);
+}
+.pgn-ctn{
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    padding-top: 15px;
+}
+.angle{
+    position: fixed;
+    font-size: 16px;
+    color: #282c3f;
+    border: none;
+    outline: none;
+    z-index: 105;
+    left: 50px;
+    top: 8px;
+    width: 66%;
+    padding-right: 8px;
+    display: block;
+    height: 40px;
+    padding: 10px 0;
+    line-height: 1.42857143;
+    background-color: #fff;
+    font-family: "Regular";
+    caret-color: red;
+}
+.commt{
+    right: 0;
+    z-index: 110;
+    top: 14px;
+    margin-right: 16px;
+    position: fixed;
+    min-height: 29px;
+    background: #fff;
+    overflow: hidden;
+}
+.recent{
+    background-color: white;
+}
+.recent-tt{
+    padding-left: 18px !important;
+    padding-top: 1px !important;
+}
+.crd-tt{
+    font-size: 12px;
+    font-weight: 700;
+    color: #535766;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+.pdt-hoz{
+    overflow-x: scroll;
+    overflow-y: hidden;
+    white-space: nowrap;
+    list-style: none;
+    margin-left: 0;
+    padding-left: 18px !important;
+    padding-bottom: 18px !important;
+    margin-top: 0;
+}
+.outt{
+    vertical-align: text-top;
+    display: inline-block;
+    padding-left: 0;
+    padding-right: 7px;
+}
+.prdt{
+    width: 150px;
+    overflow: hidden;
+    padding-bottom: 4px;
+    border: 1px solid #eaeaec;
+}
+.figg{
+    height: 200px;
+}
+.lload{
+    height: 197px;
+    background: rgb(255, 242, 223);
+    width: auto !important;
+}
+.respic{
+    width: 100%;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.pic-item{
+    width: 100%;
+    background: #fff;
+    opacity: 1;
+    transition: opacity .3s linear;
+    display: block;
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+    border-style: none;
+}
+.prd-ttl{
+    font-size: 14px;
+    padding-left: 6px;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #282c3f;
+}
+.prd-dd{
+    display: block;
+    margin-left: 6px;
+    font-size: 12px;
+    color: #a9abb3;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    margin-top: 0;
+}
+
+/* Example: Style for search result items */
+.search-result-item {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(40, 44, 63, 0.07);
+    margin-bottom: 16px;
+    padding: 16px;
+    transition: box-shadow 0.2s;
+}
+.search-result-item:hover {
+    box-shadow: 0 4px 16px rgba(40, 44, 63, 0.15);
+}
+.search-result-title {
+    font-family: "Bold";
+    font-size: 16px;
+    color: #282c3f;
+    margin-bottom: 8px;
+}
+.search-result-desc {
+    font-family: "Regular";
+    font-size: 13px;
+    color: #696e79;
+    margin-bottom: 4px;
+}
+.search-result-price {
+    font-family: "Bold";
+    color: #ff3e6c;
+    font-size: 15px;
+}
+  
